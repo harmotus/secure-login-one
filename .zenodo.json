@@ -24,13 +24,5 @@
     "mysql",
     "javascript",
     "html5"
-  ],
-  "related_identifiers": [
-    {
-      "identifier": "https://github.com/harmotus/secure-login-two",
-      "relation": "isrelatedto",
-      "scheme": "url",
-      "resource_type": "software"
-    }
   ]
 }
